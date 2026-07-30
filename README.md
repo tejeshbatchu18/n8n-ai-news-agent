@@ -46,6 +46,9 @@ Gmail
 Download the workflow JSON and import it into your n8n instance.
 
 ---
+## 🖼️ Workflow
+
+![Workflow](images/workflow.png)
 
 ## 👨‍💻 Author
 
